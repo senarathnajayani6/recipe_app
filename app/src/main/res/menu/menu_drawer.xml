@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/profile"
+        android:orderInCategory="1"
+    android:title="Profile" />
+    <item
+        android:id="@+id/nav_about_us"
+        android:icon="@drawable/info"
+        android:orderInCategory="2"
+
+    android:title="About Us" />
+    <item
+        android:id="@+id/nav_help"
+        android:orderInCategory="3"
+    android:icon="@drawable/help"
+    android:title="Help" />
+</menu>
